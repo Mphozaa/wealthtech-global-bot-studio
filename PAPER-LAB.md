@@ -4,6 +4,8 @@
 
 **Goal** — Trace one simulated contract from its entry rule to its exit. You can do this signed out. Use **Paper test** throughout.
 
+**Prefer to start without importing a file?** [Follow the one-page quick start](Quick-start.pdf) using the starter bot already in the studio.
+
 ## 1. Load the exercise
 
 1. Open [paper-lab.json](paper-lab.json) on GitHub and choose **Download raw file**. Save it with the `.json` extension.

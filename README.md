@@ -2,7 +2,7 @@
 
 # WealthTech Global · Free bot builder for Deriv
 
-[**Browse FREE BOTS →**](https://wealthtechglobal.pages.dev/#free-bots)  ·  [**Open the builder →**](https://wealthtechglobal.pages.dev/)  ·  [Try the guided example](PAPER-LAB.md)
+[**Browse FREE BOTS →**](https://wealthtechglobal.pages.dev/#free-bots)  ·  [**Open the builder →**](https://wealthtechglobal.pages.dev/)  ·  [**One-page quick start (PDF)**](Quick-start.pdf)  ·  [Guided example](PAPER-LAB.md)
 
 Start with one of **353 free demo templates** or build your own bot with blocks. Watch it respond to live Deriv prices and inspect each decision in the journal. **Paper testing requires no account or deposit.**
 
