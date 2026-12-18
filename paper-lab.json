@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "name": "Paper lab - One tick condition",
+  "plan": {
+    "symbol": "R_100",
+    "type": "DIGITOVER",
+    "digit": 5,
+    "ticks": 5,
+    "stake": 1,
+    "limit": 1,
+    "take": 1,
+    "streak": 1,
+    "runs": 1,
+    "restart": "always",
+    "match": "all",
+    "frame": 60,
+    "rules": [
+      {
+        "kind": "direction",
+        "op": "rising"
+      }
+    ]
+  }
+}
